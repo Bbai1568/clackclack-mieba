@@ -42,9 +42,13 @@
 
 ## 快速开始
 
+不想用 Git 的话，直接点右上角 **Code → Download ZIP**，解压后双击 `start.bat` 即可，它会自动装依赖并启动。
+
+用命令行：
+
 ```bash
-git clone <本仓库地址>
-cd ClackClackMieBa
+git clone https://github.com/Bbai1568/clackclack-mieba.git
+cd clackclack-mieba
 npm install
 npm start
 ```
@@ -69,7 +73,7 @@ npx electron-builder --win --x64
 ## 目录结构
 
 ```
-ClackClackMieBa/
+clackclack-mieba/
 ├─ src/
 │  ├─ main.js              主进程：窗口、托盘、全局键鼠钩子、命中判定
 │  ├─ preload.js           IPC 桥
