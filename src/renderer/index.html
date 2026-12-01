@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>Clack Clack 灭霸版</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="world">
+    <div id="puddle"></div>
+
+    <div id="pet" class="actor hit">
+      <div id="petTilt">
+        <div id="petBreathe">
+          <div id="petPulse">
+            <canvas id="petCanvas"></canvas>
+            <img id="petImg" class="hidden" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="raccoon" class="actor">
+      <div id="racPulse">
+        <canvas id="racCanvas"></canvas>
+        <img id="racImg" class="hidden" alt="" />
+      </div>
+    </div>
+
+    <div id="fx"></div>
+    <div id="keys"></div>
+
+    <div id="bubble"><span id="bubbleText"></span></div>
+
+    <div id="menu">
+      <div class="menu-title">换班（浣熊助阵）</div>
+      <div class="menu-item" data-act="pet" data-val="dress">粉裙灭霸（洛丽塔比耶）</div>
+      <div class="menu-item" data-act="pet" data-val="lying">躺平灭霸（白 T 侧躺）</div>
+      <div class="menu-item" data-act="random">随机换一个</div>
+      <div class="menu-sep"></div>
+      <div class="menu-item" data-act="toggle" data-val="sound"><span>声音</span><b id="mSound">开</b></div>
+      <div class="menu-item" data-act="toggle" data-val="keyLabels"><span>键位提示</span><b id="mKeys">开</b></div>
+      <div class="menu-item" data-act="toggle" data-val="paused"><span>暂停键鼠同步</span><b id="mPause">关</b></div>
+      <div class="menu-sep"></div>
+      <div class="menu-title">站位</div>
+      <div class="menu-row">
+        <div class="menu-item slim" data-act="lane" data-val="0.24">靠左</div>
+        <div class="menu-item slim" data-act="lane" data-val="0.5">居中</div>
+        <div class="menu-item slim" data-act="lane" data-val="0.76">靠右</div>
+      </div>
+      <div class="menu-sep"></div>
+      <div class="menu-title">大小（也可以在角色上滚轮）</div>
+      <div class="menu-row">
+        <div class="menu-item slim" data-act="scale" data-val="-0.15">缩小</div>
+        <div class="menu-item slim" data-act="scale" data-val="0">还原</div>
+        <div class="menu-item slim" data-act="scale" data-val="0.15">放大</div>
+      </div>
+      <div class="menu-sep"></div>
+      <div class="menu-item danger" data-act="quit">退出</div>
+    </div>
+  </div>
+  <script src="../../assets/props/raccoon/seq.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

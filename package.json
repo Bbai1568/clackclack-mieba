@@ -1,0 +1,55 @@
+{
+  "name": "clackclack-mieba",
+  "productName": "Clack Clack 灭霸版",
+  "version": "1.0.0",
+  "description": "Windows 桌面键鼠同步桌宠：打字点击有反馈，摸头戳身有互动，双人格换班带原声台词",
+  "main": "src/main.js",
+  "author": "bai",
+  "license": "MIT",
+  "private": false,
+  "keywords": [
+    "electron",
+    "desktop-pet",
+    "windows",
+    "canvas",
+    "uiohook"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --probe",
+    "build": "electron-builder --win --x64"
+  },
+  "dependencies": {
+    "uiohook-napi": "1.5.4"
+  },
+  "devDependencies": {
+    "electron": "33.2.0"
+  },
+  "build": {
+    "appId": "com.bai.clackclack.mieba",
+    "productName": "Clack Clack 灭霸版",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
